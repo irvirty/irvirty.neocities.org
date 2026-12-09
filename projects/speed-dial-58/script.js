@@ -1,4 +1,4 @@
-// Speed dial v.1.16.0
+// Speed dial v.1.16.1
 //https://developer.mozilla.org/en-US/docs/Web/API/Storage
 
 
@@ -21,8 +21,8 @@ var confSpeedDialDataArr = localStorage.getItem("confSpeedDialData");
 var confSpeedDialDataArr = [];
 
 confSpeedDialDataArr.push({"text":"Wikipedia", "url":"https://www.wikipedia.org/"});
-confSpeedDialDataArr.push({"text":"YouTube", "url":"https://www.youtube.com/"});
-confSpeedDialDataArr.push({"text":"Reddit", "url":"https://www.reddit.com/"});
+confSpeedDialDataArr.push({"text":"Flipboard", "url":"https://flipboard.com/"});
+confSpeedDialDataArr.push({"text":"Firefox", "url":"https://www.firefox.com/"});
 
 var confSpeedDialDataArr = JSON.stringify(confSpeedDialDataArr);
 
@@ -58,7 +58,7 @@ fPinButton = `<a title="Remove page from speed dial" id="mPin" class="inlineBloc
 });
 
 if (document.getElementById("fPinButton") != null){
-document.getElementById("fPinButton").innerHTML = fPinButton; 
+document.getElementById("fPinButton").innerHTML = fPinButton;
 }
 // // pin button and status
 
@@ -265,8 +265,12 @@ let speedDialItemUrl = confSpeedDialDataArr[index].url;
 
 //https://stackoverflow.com/questions/5383520/populate-an-input-field-with-a-string-that-contains-a-double-quote
 
+if (speedDialItemText != undefined){
 speedDialItemText = speedDialItemText.replaceAll(/"/g, '&quot;');
+}
+if (speedDialItemUrl != undefined){
 speedDialItemUrl = speedDialItemUrl.replaceAll(/"/g, '&quot;');
+}
 
 speedDialItemText = fuMClearText(speedDialItemText);
 speedDialItemUrl = fuMClearText(speedDialItemUrl);
