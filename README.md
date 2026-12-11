@@ -14,6 +14,23 @@
   
 ---
   
+## ⭐ Tag cloud:  
+  
+[css](https://github.com/topics/css?s=updated),
+[homepage](https://github.com/topics/homepage?s=updated),
+[html](https://github.com/topics/html?o=desc&s=updated),
+[javascript](https://github.com/topics/javascript?s=updated),
+[neocities](https://github.com/topics/neocities?s=updated),
+[personal-website](https://github.com/topics/personal-website?s=updated),
+[static-site](https://github.com/topics/static-site?s=updated),
+[website](https://github.com/topics/website?s=updated),
+[example](https://github.com/topics/example?s=updated),
+[example](https://github.com/topics/example?s=updated),
+[example](https://github.com/topics/example?s=updated),
+[example](https://github.com/topics/example?s=updated),
+  
+---  
+  
 # 🧾 License:  
   
 • Main: © 2025 Irvirty, license: CC BY-SA 4.0  
@@ -21,7 +38,7 @@
 Other:  
 • Roboto font: Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic). SIL Open Font License, Version 1.1  
   
----  
+---
   
 ## 💾 Download:
   
