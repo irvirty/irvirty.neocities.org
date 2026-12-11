@@ -4,7 +4,8 @@
 <!--https://stackoverflow.com/questions/61071158/add-image-with-link-in-githubs-readme-md#-->
 [![banner](/img/github-banner-settings.png)](/img/screenshot.png)
   
-🏠 Another Homepage. Search redirect (Neocities), links, a little bit about CSS, virtual world, and other.
+🏠 Another Homepage. Search redirect (Neocities), links, a little bit about CSS, virtual world, and other.  
+ℹ️ The site consists of pure HTML, CSS, and JavaScript, but many elements are pre-generated using PHP and MariaDB (XAMPP).  
   
 ---
    
@@ -25,11 +26,3 @@ Other:
 ## 💾 Download:
   
 [Download ZIP](https://github.com/irvirty/irvirty.neocities.org/archive/refs/heads/main.zip)
-
-
-
-
-<!--
-Tags backup:
-html, css, javascript, website, personal-website, homepage, startpage, neocities, search-redirect,  static-site,
--->
