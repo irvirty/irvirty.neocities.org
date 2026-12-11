@@ -16,18 +16,18 @@
   
 ## ⭐ Tag cloud:  
   
-[css](https://github.com/topics/css?s=updated),
-[homepage](https://github.com/topics/homepage?s=updated),
+[css](https://github.com/topics/css/),
+[homepage](https://github.com/topics/homepage/),
 [html](https://github.com/topics/html?o=desc&s=updated),
-[javascript](https://github.com/topics/javascript?s=updated),
-[neocities](https://github.com/topics/neocities?s=updated),
-[personal-website](https://github.com/topics/personal-website?s=updated),
-[static-site](https://github.com/topics/static-site?s=updated),
-[website](https://github.com/topics/website?s=updated),
-[example](https://github.com/topics/example?s=updated),
-[example](https://github.com/topics/example?s=updated),
-[example](https://github.com/topics/example?s=updated),
-[example](https://github.com/topics/example?s=updated),
+[javascript](https://github.com/topics/javascript/),
+[neocities](https://github.com/topics/neocities/),
+[personal-website](https://github.com/topics/personal-website/),
+[static-site](https://github.com/topics/static-site/),
+[website](https://github.com/topics/website/),
+[example](https://github.com/topics/example/),
+[example](https://github.com/topics/example/),
+[example](https://github.com/topics/example/),
+[example](https://github.com/topics/example/),
   
 ---  
   
